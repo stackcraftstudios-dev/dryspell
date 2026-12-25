@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 98%;
+    --foreground: 24 10% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 24 10% 10%;
+    --primary: 24 10% 12%;
+    --primary-foreground: 40 20% 98%;
+    --secondary: 30 12% 94%;
+    --secondary-foreground: 24 10% 16%;
+    --muted: 30 10% 94%;
+    --muted-foreground: 25 6% 42%;
+    --accent: 30 12% 93%;
+    --accent-foreground: 24 10% 12%;
+    --destructive: 0 72% 40%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 10% 88%;
+    --input: 30 10% 84%;
+    --ring: 24 10% 25%;
+    --radius: 0.625rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-stone-900 selection:text-stone-50;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
